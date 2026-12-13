@@ -32,6 +32,12 @@
   .links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 14px; padding: 28px 0 8px; }
   .links a { color: #1e6ee8; text-decoration: none; }
   .links a:hover { text-decoration: underline; }
+  .platforms { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 28px 0 8px; }
+  .platform { border: 1px solid #e5e5ea; border-radius: 16px; padding: 16px 18px; }
+  .platform h2 { font-size: 16px; margin: 0 0 8px; }
+  .platform p { margin: 10px 0 0; font-size: 14.5px; color: #444; }
+  .platform .status { margin-top: 0; }
+  .status.dev { background: rgba(255,170,0,0.16); color: #8a5a00; }
 </style>
 </head>
 <body>
@@ -54,6 +60,18 @@
 </div>
 
 <p>AAK Routes &amp; Radars avisa de radares durante tus trayectos en moto y en coche por España. Disponible en App Store.</p>
+
+<section class="platforms" aria-label="Disponibilidad por plataforma">
+  <div class="platform">
+    <h2>iPhone (iOS)</h2>
+    <span class="status">Disponible en App Store</span>
+  </div>
+  <div class="platform">
+    <h2>Android</h2>
+    <span class="status dev">En desarrollo</span>
+    <p>Todavía no está disponible en Google Play.</p>
+  </div>
+</section>
 
 <div class="links">
   <a href="/aakroutesradars/privacy/">Política de Privacidad</a>
