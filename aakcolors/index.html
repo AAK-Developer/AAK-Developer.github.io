@@ -30,6 +30,12 @@ h1 { font-size: 30px; margin: 0 0 8px; }
 .links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 14px; padding: 28px 0 8px; }
 .links a { color: #7909f7; text-decoration: underline; }
 a:focus-visible { outline: 3px solid #7909f7; outline-offset: 2px; border-radius: 2px; }
+.platforms { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 28px 0 8px; }
+.platform { border: 1px solid #e5e5ea; border-radius: 16px; padding: 16px 18px; }
+.platform h2 { font-size: 16px; margin: 0 0 8px; }
+.platform p { margin: 0; font-size: 14.5px; color: #444; }
+.platform .status { margin-top: 0; }
+.status.dev { background: rgba(255,170,0,0.16); color: #8a5a00; }
 </style>
 </head>
 <body>
@@ -52,6 +58,18 @@ a:focus-visible { outline: 3px solid #7909f7; outline-offset: 2px; border-radius
 </div>
 
 <p>AAK Colors enfoca con la cámara y te dice en voz alta qué color tiene lo que tienes delante. El reconocimiento se hace en tu propio iPhone, sin conexión a internet, y habla en español, catalán e inglés. Descarga gratuita, con 24 horas de uso completo para probarla.</p>
+
+<section class="platforms" aria-label="Disponibilidad por plataforma">
+  <div class="platform">
+    <h2>iPhone (iOS)</h2>
+    <span class="status">Disponible en App Store</span>
+  </div>
+  <div class="platform">
+    <h2>Android</h2>
+    <span class="status dev">En desarrollo</span>
+    <p style="margin-top:10px;">Todavía no está disponible en Google Play.</p>
+  </div>
+</section>
 </main>
 
 <footer class="links">
